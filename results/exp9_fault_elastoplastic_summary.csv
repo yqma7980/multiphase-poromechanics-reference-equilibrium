@@ -1,0 +1,10 @@
+flow_rule,psi_dp,mesh,ndof,formulation,completed,dt_ks,increments,cutbacks,iterations,init_free_Ru_norm_kN,t0_spurious_yielded_gps,t0_spurious_max_epbar_pct,first_yield_time_ks,final_yielded_gps,final_max_epbar_pct,peak_top_uy_um,max_caprock_Sn
+associative,0.45,36x28_body_fitted_60deg_split_pc,4384,OF,False,2.5,0,6,6,321.3390882532569,0,0.0,-1.0,0,0.0,0.0,0.0
+associative,0.45,36x28_body_fitted_60deg_split_pc,4384,OF_NO_GUARD,True,2.5,80,0,241,321.3390882532569,0,0.0,25.0,260,0.008465351836196773,513.4439012022929,3.329266389283248e-13
+associative,0.45,36x28_body_fitted_60deg_split_pc,4384,BC,True,2.5,80,0,246,0.0,0,0.0,87.5,241,0.006548683520123518,404.09677680709495,1.1679174878606696e-12
+associative,0.45,36x28_body_fitted_60deg_split_pc,4384,EXACT_2P,True,2.5,80,0,243,0.0,0,0.0,50.0,258,0.007850259529322109,404.4134539590048,2.3781719630186035e-13
+associative,0.45,36x28_body_fitted_60deg_split_pc,4384,REF,True,2.5,80,0,240,0.0,0,0.0,170.0,15,0.0006919768107500053,171.677622898072,4.763204808681752e-14
+non_associative,0.15,36x28_body_fitted_60deg_split_pc,4384,OF_NO_GUARD,True,2.5,80,0,243,321.3390882532569,0,0.0,25.0,260,0.009682741769717161,510.4571705542807,3.4162513340513654e-13
+non_associative,0.15,36x28_body_fitted_60deg_split_pc,4384,BC,True,2.5,80,0,240,0.0,0,0.0,87.5,242,0.0072006884524670675,402.60053320381894,4.3350941740838626e-13
+non_associative,0.15,36x28_body_fitted_60deg_split_pc,4384,EXACT_2P,True,2.5,80,0,241,0.0,0,0.0,50.0,258,0.008697190069177657,401.9073108217887,4.909634298705939e-13
+non_associative,0.15,36x28_body_fitted_60deg_split_pc,4384,REF,True,2.5,80,0,240,0.0,0,0.0,170.0,15,0.0007661614356360617,171.65332797782526,2.857826084637394e-14

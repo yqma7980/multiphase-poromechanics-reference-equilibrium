@@ -1,0 +1,36 @@
+{
+  "wall_time_s": 227.25,
+  "terzaghi_11a": {
+    "p0_undrained_kPa": 76.55502392344498,
+    "u0_undrained_mm": -0.0645933014354067,
+    "u_inf_drained_mm": -0.16666666666666666,
+    "isochrone_rel_L2_errors": {
+      "Tv_0.05": 0.0017633820310623423,
+      "Tv_0.20": 0.0012416447965147015,
+      "Tv_0.50": 0.003765313887118456,
+      "Tv_1.00": 0.008362741435247761
+    },
+    "max_isochrone_rel_L2_pct": 0.8362741435247761
+  },
+  "mcwhorter_sunada_11b": {
+    "imbibition_rate_A_m_s_half": 0.00016593023966421667,
+    "profile_rel_L2_errors": {
+      "t_200s": 0.0123265937245746,
+      "t_800s": 0.00606768319824023,
+      "t_1800s": 0.0037924120306345693
+    },
+    "max_profile_rel_L2_pct": 1.23265937245746
+  },
+  "liakopoulos_11c": {
+    "ny_elements": 40,
+    "max_Sw_domain": 1.000029464628573,
+    "q0_saturated_cm_per_min": 0.026486999999999997,
+    "outflow_rmse_2phase_cm_per_min": 0.00123587978648776,
+    "outflow_nrmse_2phase_pct": 4.665986281903424,
+    "outflow_nrmse_passive_air_pct": 24.047426046484723,
+    "final_120min_top_pw_kPa": -9.202640499712818,
+    "final_120min_top_Sw": 0.9040202059339205,
+    "final_120min_top_uy_mm": -1.5921689244576926,
+    "final_120min_q_drain_cm_per_min": 0.0019598200396422146
+  }
+}
