@@ -4,7 +4,8 @@ Public processed benchmark datasets, standalone single-cell five-stage diagnosti
 
 > **Reference-state equilibrium consistency for equivalent pore pressure coupling in multiphase poromechanics: Variational analysis, diagnostics, and monolithic convergence**  
 > Yangqi Ma, Weiji Sun*, Bing Liang, Shi He, Bo Liang  
-> Submitted to *Computer Methods in Applied Mechanics and Engineering* (*CMAME*).
+> Submitted to *Computer Methods in Applied Mechanics and Engineering* (*CMAME*).  
+> **Zenodo DOI (`v1.0.0`)**: [10.5281/zenodo.25387068](https://doi.org/10.5281/zenodo.25387068) | **GitHub**: https://github.com/yqma7980/multiphase-poromechanics-reference-equilibrium
 
 ---
 

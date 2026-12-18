@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use these datasets or diagnostic reproduction scripts, please cite the accompanying article and software archive."
 title: "Processed datasets and diagnostic postprocessing for reference-state equilibrium consistency in multiphase poromechanics"
 version: "1.0.0"
+doi: "10.5281/zenodo.25387068"
 date-released: "2026-12-18"
 url: "https://github.com/yqma7980/multiphase-poromechanics-reference-equilibrium"
 repository-code: "https://github.com/yqma7980/multiphase-poromechanics-reference-equilibrium"
